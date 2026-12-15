@@ -2,11 +2,11 @@ module xswap
 
 go 1.26.6
 
-require golang.org/x/term v0.48.0
+require golang.org/x/term v0.49.0
 
 require (
 	charm.land/bubbletea/v2 v2.1.2
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 )
 
 require (
